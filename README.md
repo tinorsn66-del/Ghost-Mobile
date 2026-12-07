@@ -1,2 +1,3 @@
-# Ghost-Mobile
-Ghost AI Android companion application
+# Ghost Mobile RC8.1
+
+Android sensory gateway for RC7. The optional Tailscale IPv4 override preserves the HTTPS URL, hostname verification, SNI, and normal certificate validation. Enter the server's .ts.net HTTPS URL and its Tailscale IPv4 separately. No credentials or device addresses are embedded. The application sends measured light, motion and sound features only, not raw media. Sensors stop when the app is backgrounded. Build using JDK 17, Gradle 8.9 and Android SDK 35. Download the debug APK from Actions artifacts. A CI debug APK may use a different signing key than a locally built APK; uninstalling the old app may be necessary and removes its data.
