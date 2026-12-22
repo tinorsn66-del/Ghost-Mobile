@@ -1,0 +1,3 @@
+# Ghost Mobile RC8.3 – Perception Preview
+
+Toimii toimitetun RC8 Coren kanssa. Käytä `bash rakenna.sh` paikallisessa ghost-mobile-dev-kontissa. Personal-käännös lukee yhteysavaimen `~/.ghost_mobile_token`-tiedostosta; public-käännös `bash rakenna.sh --public` ei sisällä osoitetta, IP:tä tai avainta. Personal-APK:sta avain voidaan purkaa: älä jaa sitä. Sovelluksessa valitse raakamedian lupa erikseen ja käynnistä molemmat aistit. Molemmat aistit voidaan pysäyttää yhdessä tai erikseen. Yhteyden ja tulkinnan tilan voi seurata tietokoneen /senses-näkymästä. Ei äänentoistoa, taustakuvausta tai resurssipuhelimen etäohjausta tässä versiossa. Android-lähdekoodin syntaksi tarkistettu, APK:n käännös ja laitetestaus vielä tekemättä. Katso RC8-ytimen README_RC8_FI.md.

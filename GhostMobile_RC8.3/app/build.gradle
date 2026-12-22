@@ -1,0 +1,10 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'fi.ghost.mobile'
+ compileSdk 35
+ defaultConfig { applicationId 'fi.ghost.mobile'; minSdk 26; targetSdk 35; versionCode 4; versionName '0.1-RC8.3'; buildConfigField 'String', 'GHOST_URL', groovy.json.JsonOutput.toJson(System.getenv('GHOST_URL') ?: ''); buildConfigField 'String', 'GHOST_IP', groovy.json.JsonOutput.toJson(System.getenv('GHOST_IP') ?: ''); buildConfigField 'String', 'GHOST_TOKEN', groovy.json.JsonOutput.toJson(System.getenv('GHOST_MOBILE_TOKEN') ?: '') }
+ buildFeatures { buildConfig true }
+ compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+
+dependencies { implementation 'com.squareup.okhttp3:okhttp:4.12.0' }
